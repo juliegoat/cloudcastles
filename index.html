@@ -10,6 +10,15 @@
     </style>
   </head>
   <body>
+    <!-- Lets the page work even when served unbuilt (no bundler). Keep version in sync with package.json. -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
     <script type="module" src="/main.js"></script>
   </body>
 </html>
